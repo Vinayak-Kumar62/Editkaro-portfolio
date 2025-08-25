@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editkaro.in - Video Editing & Social Media Marketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> <!-- External CSS file (optional) -->
+</head>
+<body class="bg-gray-900 text-gray-100">
+
+    <!-- Header -->
+    <header class="bg-gray-900 bg-opacity-80 backdrop-blur-md fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-white">Editkaro.in</h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-lg hover:text-pink-500 transition-colors">Home</a>
+                <a href="#work" class="text-lg hover:text-pink-500 transition-colors">Work</a>
+                <a href="#about" class="text-lg hover:text-pink-500 transition-colors">About</a>
+                <a href="#contact" class="text-lg hover:text-pink-500 transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center text-center overflow-hidden">
+        <video autoplay muted loop class="hero-video">
+            <source src="https://placehold.co/1920x1080.mp4?text=Hero+Video" type="video/mp4" onerror="this.style.display='none'">
+        </video>
+        <div class="z-10">
+            <h2 class="text-5xl md:text-7xl font-extrabold text-white leading-tight mb-4 reveal">Bringing Your Vision to Life</h2>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 reveal">One frame at a time.</p>
+            <a href="#work" class="bg-pink-600 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-pink-700 transition-all duration-300 transform hover:scale-105 reveal">View Our Work</a>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 reveal">Our Portfolio</h2>
+            
+            <!-- Filter Buttons -->
+            <div id="filter-buttons" class="flex flex-wrap justify-center gap-4 mb-12 reveal">
+                <button class="filter-btn active bg-gray-700 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-full" data-filter="all">All</button>
+                <button class="filter-btn bg-gray-700 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-full" data-filter="short-form">Short-form</button>
+                <button class="filter-btn bg-gray-700 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-full" data-filter="long-form">Long-form</button>
+                <button class="filter-btn bg-gray-700 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-full" data-filter="gaming">Gaming</button>
+                <button class="filter-btn bg-gray-700 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-full" data-filter="ecommerce">eCommerce</button>
+                <button class="filter-btn bg-gray-700 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-full" data-filter="anime">Anime</button>
+                <button class="filter-btn bg-gray-700 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-full" data-filter="football">Football</button>
+                <button class="filter-btn bg-gray-700 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-full" data-filter="documentry">Documentary</button>
+                <button class="filter-btn bg-gray-700 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-full" data-filter="ads">Ads</button>
+                <button class="filter-btn bg-gray-700 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-full" data-filter="color grading">Color Grading</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio items injected by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 reveal">
+                    <img src="https://placehold.co/600x400/1F2937/FFFFFF?text=Editkaro.in+Team" alt="About Us" class="rounded-lg shadow-2xl">
+                </div>
+                <div class="md:w-1/2 md:pl-12 reveal">
+                    <h2 class="text-4xl font-bold mb-4">About Editkaro.in</h2>
+                    <p class="text-lg text-gray-300 mb-4">We are a passionate team of creative professionals specializing in social media marketing and video editing.</p>
+                    <p class="text-lg text-gray-300">From dynamic short-form videos to immersive long-form content, we bring your ideas to life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-4 reveal">Get In Touch</h2>
+            <form class="max-w-xl mx-auto reveal">
+                <div class="flex flex-col md:flex-row gap-4 mb-4">
+                    <input type="text" placeholder="Your Name" class="w-full bg-gray-800 rounded-lg py-3 px-4 text-white focus:ring-2 focus:ring-pink-500">
+                    <input type="email" placeholder="Your Email" class="w-full bg-gray-800 rounded-lg py-3 px-4 text-white focus:ring-2 focus:ring-pink-500">
+                </div>
+                <textarea placeholder="Your Message" rows="5" class="w-full bg-gray-800 rounded-lg py-3 px-4 text-white mb-4 focus:ring-2 focus:ring-pink-500"></textarea>
+                <button type="submit" class="bg-pink-600 text-white font-bold py-3 px-8 rounded-full hover:bg-pink-700 transform hover:scale-105">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-400">
+            <p>&copy; 2024 Editkaro.in. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Video Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="close" id="close-lightbox">&times;</span>
+            <div class="lightbox-iframe-container">
+                <iframe id="lightbox-iframe" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script> <!-- External JS file (optional) -->
+</body>
+</html>
